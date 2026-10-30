@@ -10,17 +10,17 @@ MDWork 是一款面向技术写作和架构文档的 Markdown 编辑器，提供
 - [Mermaid 示例库](Mermaid-Gallery)：48 个经过真实浏览器 SVG/PDF 渲染验证的案例。
 - [固定分层架构图](Layers-Architecture)：`layers` 自定义语法、分组、跨列与双向关系。
 
-## 下载 MDWork 1.0.0.1
+## 下载 MDWork 1.0.0.2
 
-所有二进制附件统一位于 [GitHub Release 1.0.0.1](https://github.com/blood9009/MDWork/releases/tag/1.0.0.1)。
+所有二进制附件统一位于 [GitHub Release 1.0.0.2](https://github.com/blood9009/MDWork/releases/tag/1.0.0.2)。
 
 | 平台 | 下载 | 说明 |
 | --- | --- | --- |
-| macOS Universal | [DMG](https://github.com/blood9009/MDWork/releases/download/1.0.0.1/MDWork-1.0.0.1-macos-universal.dmg) | Apple Silicon 与 Intel |
-| macOS arm64 | [DMG](https://github.com/blood9009/MDWork/releases/download/1.0.0.1/MDWork-1.0.0.1-macos-arm64.dmg) | 仅 Apple Silicon |
-| Windows x64 | [便携 ZIP](https://github.com/blood9009/MDWork/releases/download/1.0.0.1/MDWork-1.0.0.1-win.zip) | 解压后运行 `MDWork.exe` |
-| VS Code | [VSIX](https://github.com/blood9009/MDWork/releases/download/1.0.0.1/MDWork-vscode-1.0.0.1.vsix) | 使用“从 VSIX 安装” |
-| 全部平台 | [SHA-256 校验文件](https://github.com/blood9009/MDWork/releases/download/1.0.0.1/SHA256SUMS.txt) | 安装前核对附件 |
+| macOS Universal | [DMG](https://github.com/blood9009/MDWork/releases/download/1.0.0.2/MDWork-1.0.0.2-macos-universal.dmg) | Apple Silicon 与 Intel |
+| macOS arm64 | [DMG](https://github.com/blood9009/MDWork/releases/download/1.0.0.2/MDWork-1.0.0.2-macos-arm64.dmg) | 仅 Apple Silicon |
+| Windows x64 | [便携 ZIP](https://github.com/blood9009/MDWork/releases/download/1.0.0.2/MDWork-1.0.0.2-win.zip) | 解压后运行 `MDWork.exe` |
+| VS Code | [VSIX](https://github.com/blood9009/MDWork/releases/download/1.0.0.2/MDWork-vscode-1.0.0.2.vsix) | 使用“从 VSIX 安装” |
+| 全部平台 | [SHA-256 校验文件](https://github.com/blood9009/MDWork/releases/download/1.0.0.2/SHA256SUMS.txt) | 安装前核对附件 |
 
 macOS 应用使用 Apple Development 身份签名，但未经过 Apple 公证；Windows 包未配置代码签名。请只使用 Release 页面附件，并在安装前核对 SHA-256。
 
