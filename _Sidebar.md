@@ -1,4 +1,4 @@
-**MDWork 1.0.0**
+**MDWork 1.0.0.1**
 
 - [Wiki 首页](Home)
 - [中文用户手册](User-Guide-zh-CN)
@@ -9,5 +9,5 @@
 
 ---
 
-- [下载 Release](https://github.com/blood9009/MDWork/releases/tag/1.0.0.0)
+- [下载 Release](https://github.com/blood9009/MDWork/releases/tag/1.0.0.1)
 - [项目仓库](https://github.com/blood9009/MDWork)
